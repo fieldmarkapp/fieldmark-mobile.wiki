@@ -80,7 +80,7 @@ The purpose of [insert app name] is to simplify the process of documenting/recor
 * Existing applications are clunky, not intuitive, missing features, or are geared towards contractors or for site audits, not necessarily for use in the early stages of design.
 * Top of the line equipment, like 3D scanners, are out of budget for most people and businesses (~$16,000).
 
-ArchToolbox eliminates these unnecessary steps by maximizing time spent in the field (saving both time and money), while also making it easy to revisit/share the information that was documented. 
+**ArchToolbox eliminates these unnecessary steps by maximizing time spent in the field (saving both time and money), while also making it easy to revisit/share the information that was documented. **
 
 **Wide target market, including:**
 Architects, interior designers, engineers, general contractors, subcontractors, building inspectors, project managers, homeowners looking to renovate, and diy enthusiasts. 
