@@ -1,19 +1,19 @@
 [insert app name] 
 
 Name suggestions:
-OnSite
-SiteVisit
-ArchToolbox
-ArchLogiQ
-ArchTECH
-ArchTEK
+*OnSite
+*SiteVisit
+*ArchToolbox
+*ArchLogiQ
+*ArchTECH
+*ArchTEK
 
 ### Description of Minimal Viable Product (MVP)
 [insert app name] is an easy to use mobile solution for on-site field visits.  This application makes information gathering easy and allows for efficient and simplified data collection with an intuitive user interface that produces high quality, visually appealing, site observation reports.
 
 ### Features include:
--Mobile platform
--Upload plans (CAD) to the “cloud” (not sure if this is possible, but can a plan be “pinned” to google maps so the user wouldn’t need to locate where they are on the drawing? The drawing would automatically reorient as the user is walking through the site (like a real map), using geolocation?)
+*Mobile platform
+*Upload plans (CAD) to the “cloud” (not sure if this is possible, but can a plan be “pinned” to google maps so the user wouldn’t need to locate where they are on the drawing? The drawing would automatically reorient as the user is walking through the site (like a real map), using geolocation?)
 -“Drop a pin” on the plan to set a location
 -Take photos (option to add markup - dimensions, area of focus etc.), add comments, assign tasks (ex. assign a task to someone on the team, or who to follow up with for an issue), or take quick measurements (build floor plans? maybe option to export to AutoCAD or SketchUp?)
 -Data syncs / autosave when changes are made
