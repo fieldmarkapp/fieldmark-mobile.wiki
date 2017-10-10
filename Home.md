@@ -10,14 +10,18 @@ ArchiTek is a mobile / dashboard solution that makes it easy to collect, organiz
 * Take photos and add comments at specified location
 * Data syncs / autosave when changes are made
 
-## Stretch Goals:
-* Image annotations for both schematic drawings and photo images
-* Export data as a site observation report to share with other members on the team
-* Local storage
-* Cross-platform
-* Integration of AR for in-app measurement
-* Export of dimensions to 2D / 3D software
-* Integration with 3D scanners
+## User Stories (dashboard):
+* As a user I can log in to the dashboard and access my current projects.
+* As a user I can access details of a specific project.
+* As a user I can view the information recorded from a site visit.
+* As an admin I can add a new project, edit an existing project, and delete projects.
+* As an admin I can a assign team members to projects.
+* As a user I can upload a set of schematic drawings before going to the job site.
+
+## User Stories (mobile)
+* As a user I can log in to the app.
+* As a user I can access the projects I've been assigned to.
+* As a user I can mark a location on an uploaded schematic drawing to start taking field notes or pictures
 
 ## Delegation of task and responsibilities
 * Dory: 
@@ -71,4 +75,13 @@ The purpose of ArchiTek is to simplify the process of documenting / recording no
 ArchiTek eliminates these unnecessary steps by maximizing time spent in the field (saving both time and money), while also making it easy to revisit / share the information that was documented.
 
 **Wide target market, including:**
-Architects, interior designers, engineers, general contractors, subcontractors, building inspectors, project managers, homeowners looking to renovate, and diy enthusiasts. 
+Architects, interior designers, engineers, general contractors, subcontractors, building inspectors, project managers, homeowners looking to renovate, and diy enthusiasts.
+
+## Stretch Goals:
+* Image annotations for both schematic drawings and photo images
+* Export data as a site observation report to share with other members on the team
+* Local storage
+* Cross-platform
+* Integration of AR for in-app measurement
+* Export of dimensions to 2D / 3D software
+* Integration with 3D scanners
