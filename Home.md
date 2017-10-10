@@ -1,4 +1,4 @@
-### ArchiTek
+# ArchiTek
 
 ## Description of Minimal Viable Product (MVP)
 ArchiTek is a mobile / dashboard solution that makes it easy to collect, organize, and manage data from on-site field visits; the goal is to simplify an existing overly-complicated process to provide a more efficient workflow.
@@ -23,7 +23,7 @@ ArchiTek is a mobile / dashboard solution that makes it easy to collect, organiz
 * As a user I can access the projects I've been assigned to.
 * As a user I can mark a location on an uploaded schematic drawing to start taking field notes or pictures
 
-## Delegation of task and responsibilities
+## Delegation of tasks and responsibilities
 * Dory: 
 * Luke:
 * Scott:
