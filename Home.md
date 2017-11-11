@@ -1,7 +1,7 @@
-# ArchiTek
+# FieldMark
 
 ## Description of Minimal Viable Product (MVP)
-ArchiTek is a mobile / dashboard solution that makes it easy to collect, organize, and manage data from on-site field visits; the goal is to simplify an existing overly-complicated process to provide a more efficient workflow.
+FieldMark is a mobile / dashboard solution that makes it easy to collect, organize, and manage data from on-site field visits; the goal is to simplify an existing overly-complicated process to provide a more efficient workflow.
 
 ## Features include:
 * Mobile + dashboard 
